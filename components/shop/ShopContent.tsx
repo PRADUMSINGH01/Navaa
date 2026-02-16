@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect, useRef } from "react";
 import { useSearchParams } from "next/navigation";
 import { ProductCard } from "@/components/products/ProductCard";
+import { getProducts } from "@/app/actions/get-products";
 import {
     SlidersHorizontal,
     X,
@@ -13,6 +14,7 @@ import {
     Grid3X3,
     Check,
     Sparkles,
+    Loader2
 } from "lucide-react";
 
 interface Product {
@@ -37,8 +39,9 @@ interface Category {
 }
 
 interface ShopContentProps {
-    products: Product[];
+    initialProducts: Product[];
     categories: Category[];
+    initialLastDocId: string | null;
 }
 
 const SORT_OPTIONS = [
@@ -78,9 +81,19 @@ function parsePrice(price: string | number): number {
     return Number(String(price).replace(/[^0-9.]/g, "")) || 0;
 }
 
-export function ShopContent({ products, categories }: ShopContentProps) {
+export function ShopContent({ initialProducts, categories, initialLastDocId }: ShopContentProps) {
     const searchParams = useSearchParams();
 
+    // Data State
+    const [products, setProducts] = useState<Product[]>(initialProducts);
+    const [lastDocId, setLastDocId] = useState<string | null>(initialLastDocId);
+    const [loadingMore, setLoadingMore] = useState(false);
+    const [hasMore, setHasMore] = useState(!!initialLastDocId);
+
+    // Observer Ref
+    const observerTarget = useRef<HTMLDivElement>(null);
+
+    // Filter State
     const [search, setSearch] = useState("");
     const [selectedCategories, setSelectedCategories] = useState<string[]>(() => {
         const cat = searchParams.get("category");
@@ -102,6 +115,52 @@ export function ShopContent({ products, categories }: ShopContentProps) {
         sizes: false,
         tags: false,
     });
+
+    // Load More Logic
+    const loadMoreProducts = useCallback(async () => {
+        if (loadingMore || !hasMore || !lastDocId) return;
+
+        setLoadingMore(true);
+        try {
+            const { products: newProducts, lastDocId: newLastDocId, hasMore: newHasMore } = await getProducts(lastDocId, 12);
+
+            setProducts(prev => {
+                // Avoid duplicates just in case
+                const existingIds = new Set(prev.map(p => p.id));
+                const uniqueNewProducts = newProducts.filter(p => !existingIds.has(p.id));
+                return [...prev, ...uniqueNewProducts];
+            });
+            setLastDocId(newLastDocId);
+            setHasMore(newHasMore);
+        } catch (error) {
+            console.error("Failed to load more products", error);
+        } finally {
+            setLoadingMore(false);
+        }
+    }, [lastDocId, hasMore, loadingMore]);
+
+    // Intersection Observer
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            (entries) => {
+                if (entries[0].isIntersecting && hasMore && !loadingMore) {
+                    loadMoreProducts();
+                }
+            },
+            { threshold: 0.1 } // Trigger when 10% of the target is visible
+        );
+
+        if (observerTarget.current) {
+            observer.observe(observerTarget.current);
+        }
+
+        return () => {
+            if (observerTarget.current) {
+                observer.unobserve(observerTarget.current);
+            }
+        };
+    }, [hasMore, loadingMore, loadMoreProducts]);
+
 
     const toggleSection = (key: keyof typeof openSections) => {
         setOpenSections((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -273,15 +332,15 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                 toggleFilter(catName, selectedCategories, setSelectedCategories)
                             }
                             className={`flex items-center justify-between w-full px-2.5 py-2 rounded-lg text-sm transition-all ${isActive
-                                    ? "text-rose-700 font-medium bg-rose-50"
-                                    : "text-gray-600 hover:bg-rose-50/50 hover:text-gray-800"
+                                ? "text-rose-700 font-medium bg-rose-50"
+                                : "text-gray-600 hover:bg-rose-50/50 hover:text-gray-800"
                                 }`}
                         >
                             <div className="flex items-center gap-2.5">
                                 <div
                                     className={`w-4 h-4 rounded-md flex items-center justify-center transition-all ${isActive
-                                            ? "bg-rose-500 border-rose-500 shadow-sm shadow-rose-200"
-                                            : "border border-gray-300 bg-white"
+                                        ? "bg-rose-500 border-rose-500 shadow-sm shadow-rose-200"
+                                        : "border border-gray-300 bg-white"
                                         }`}
                                 >
                                     {isActive && <Check className="w-3 h-3 text-white" />}
@@ -307,15 +366,15 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                 toggleFilter(i, selectedPriceRanges, setSelectedPriceRanges)
                             }
                             className={`flex items-center w-full px-2.5 py-2 rounded-lg text-sm transition-all ${isActive
-                                    ? "text-rose-700 font-medium bg-rose-50"
-                                    : "text-gray-600 hover:bg-rose-50/50 hover:text-gray-800"
+                                ? "text-rose-700 font-medium bg-rose-50"
+                                : "text-gray-600 hover:bg-rose-50/50 hover:text-gray-800"
                                 }`}
                         >
                             <div className="flex items-center gap-2.5">
                                 <div
                                     className={`w-4 h-4 rounded-md flex items-center justify-center transition-all ${isActive
-                                            ? "bg-rose-500 border-rose-500 shadow-sm shadow-rose-200"
-                                            : "border border-gray-300 bg-white"
+                                        ? "bg-rose-500 border-rose-500 shadow-sm shadow-rose-200"
+                                        : "border border-gray-300 bg-white"
                                         }`}
                                 >
                                     {isActive && <Check className="w-3 h-3 text-white" />}
@@ -339,8 +398,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                     toggleFilter(color.name, selectedColors, setSelectedColors)
                                 }
                                 className={`w-8 h-8 rounded-full flex items-center justify-center transition-all hover:scale-110 ${isActive
-                                        ? "ring-2 ring-offset-2 ring-rose-400 scale-110"
-                                        : "shadow-inner"
+                                    ? "ring-2 ring-offset-2 ring-rose-400 scale-110"
+                                    : "shadow-inner"
                                     } ${color.name === "White" ? "border border-gray-200" : ""}`}
                                 style={{ backgroundColor: color.hex }}
                                 title={color.name}
@@ -348,8 +407,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                 {isActive && (
                                     <Check
                                         className={`w-3.5 h-3.5 drop-shadow-sm ${color.name === "White" || color.name === "Yellow"
-                                                ? "text-gray-900"
-                                                : "text-white"
+                                            ? "text-gray-900"
+                                            : "text-white"
                                             }`}
                                     />
                                 )}
@@ -371,8 +430,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                     toggleFilter(size, selectedSizes, setSelectedSizes)
                                 }
                                 className={`py-2 text-xs font-medium rounded-lg border transition-all ${isActive
-                                        ? "bg-rose-500 text-white border-rose-500 shadow-sm shadow-rose-200"
-                                        : "bg-white text-gray-600 border-gray-200 hover:border-rose-200 hover:text-rose-600"
+                                    ? "bg-rose-500 text-white border-rose-500 shadow-sm shadow-rose-200"
+                                    : "bg-white text-gray-600 border-gray-200 hover:border-rose-200 hover:text-rose-600"
                                     } ${size === "Free Size" ? "col-span-2" : ""}`}
                             >
                                 {size}
@@ -394,8 +453,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                     toggleFilter(tag, selectedTags, setSelectedTags)
                                 }
                                 className={`px-3 py-1.5 text-xs font-medium rounded-full border transition-all ${isActive
-                                        ? "bg-rose-500 text-white border-rose-500 shadow-sm"
-                                        : "bg-white text-gray-600 border-gray-200 hover:border-rose-200 hover:text-rose-600 hover:bg-rose-50"
+                                    ? "bg-rose-500 text-white border-rose-500 shadow-sm"
+                                    : "bg-white text-gray-600 border-gray-200 hover:border-rose-200 hover:text-rose-600 hover:bg-rose-50"
                                     }`}
                             >
                                 {tag}
@@ -600,8 +659,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                 <button
                                     onClick={() => setGridCols(3)}
                                     className={`p-2 transition-all ${gridCols === 3
-                                            ? "bg-rose-500 text-white"
-                                            : "text-rose-300 hover:text-rose-500 hover:bg-rose-50"
+                                        ? "bg-rose-500 text-white"
+                                        : "text-rose-300 hover:text-rose-500 hover:bg-rose-50"
                                         }`}
                                 >
                                     <Grid3X3 className="w-4 h-4" />
@@ -609,8 +668,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                                 <button
                                     onClick={() => setGridCols(4)}
                                     className={`p-2 transition-all ${gridCols === 4
-                                            ? "bg-rose-500 text-white"
-                                            : "text-rose-300 hover:text-rose-500 hover:bg-rose-50"
+                                        ? "bg-rose-500 text-white"
+                                        : "text-rose-300 hover:text-rose-500 hover:bg-rose-50"
                                         }`}
                                 >
                                     <LayoutGrid className="w-4 h-4" />
@@ -636,8 +695,8 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                     {/* Product Grid */}
                     <div
                         className={`grid grid-cols-2 gap-4 md:gap-6 ${gridCols === 3
-                                ? "md:grid-cols-3"
-                                : "md:grid-cols-3 lg:grid-cols-4"
+                            ? "md:grid-cols-3"
+                            : "md:grid-cols-3 lg:grid-cols-4"
                             }`}
                     >
                         {filteredProducts.map((product) => (
@@ -656,8 +715,25 @@ export function ShopContent({ products, categories }: ShopContentProps) {
                         ))}
                     </div>
 
+                    {/* Infinite Scroll Trigger */}
+                    {hasMore && (
+                        <div
+                            ref={observerTarget}
+                            className="flex justify-center items-center py-10 w-full"
+                        >
+                            {loadingMore ? (
+                                <div className="flex flex-col items-center gap-2">
+                                    <Loader2 className="w-6 h-6 animate-spin text-rose-500" />
+                                    <span className="text-xs text-gray-400 font-medium tracking-wide uppercase">Loading more styles...</span>
+                                </div>
+                            ) : (
+                                <div className="h-4" />
+                            )}
+                        </div>
+                    )}
+
                     {/* Empty State */}
-                    {filteredProducts.length === 0 && (
+                    {filteredProducts.length === 0 && !loadingMore && (
                         <div className="text-center py-24">
                             <div className="w-24 h-24 rounded-full bg-gradient-to-br from-rose-50 to-pink-50 flex items-center justify-center mx-auto mb-6 shadow-inner">
                                 <Sparkles className="w-10 h-10 text-rose-300" />

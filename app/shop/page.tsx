@@ -1,21 +1,9 @@
 import { Suspense } from "react";
 import { db } from "@/lib/firebase-admin";
 import { ShopContent } from "@/components/shop/ShopContent";
+import { getProducts } from "@/app/actions/get-products";
 
 export const revalidate = 0;
-
-async function getProducts() {
-    try {
-        const productsSnapshot = await db.collection("products").orderBy("createdAt", "desc").get();
-        return productsSnapshot.docs.map(doc => ({
-            id: doc.id,
-            ...doc.data()
-        })) as any[];
-    } catch (error) {
-        console.error("Error fetching products:", error);
-        return [];
-    }
-}
 
 async function getCategories() {
     try {
@@ -30,9 +18,17 @@ async function getCategories() {
     }
 }
 
-export default async function ShopPage() {
-    const [allProducts, allCategories] = await Promise.all([
-        getProducts(),
+export default async function ShopPage(props: { searchParams: Promise<{ [key: string]: string | string[] | undefined }> }) {
+    const searchParams = await props.searchParams;
+    const categoryParam = searchParams.category;
+    const categories = typeof categoryParam === 'string'
+        ? [categoryParam]
+        : Array.isArray(categoryParam)
+            ? categoryParam
+            : undefined;
+
+    const [productsData, allCategories] = await Promise.all([
+        getProducts(null, 12, { category: categories as string[] | undefined }),
         getCategories(),
     ]);
 
@@ -84,8 +80,9 @@ export default async function ShopPage() {
             <div className="container mx-auto px-4 py-8 md:py-10">
                 <Suspense>
                     <ShopContent
-                        products={allProducts}
+                        initialProducts={productsData.products}
                         categories={allCategories}
+                        initialLastDocId={productsData.lastDocId}
                     />
                 </Suspense>
             </div>

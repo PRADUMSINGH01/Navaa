@@ -1,8 +1,0 @@
-var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/pages/_error.js")
-R.c("server/chunks/ssr/node_modules__pnpm_8aade4c3._.js")
-R.c("server/chunks/ssr/[externals]_next_dist_shared_lib_no-fallback-error_external_59b92b38.js")
-R.c("server/chunks/ssr/node_modules__pnpm_834b483e._.js")
-R.c("server/chunks/ssr/[externals]__fa248b9f._.js")
-R.c("server/chunks/ssr/9d731_next_c627cbbf._.js")
-R.m("[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/error.js [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/document.js [ssr] (ecmascript)\", INNER_APP => \"[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/app.js [ssr] (ecmascript)\" } [ssr] (ecmascript)")
-module.exports=R.m("[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/error.js [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/document.js [ssr] (ecmascript)\", INNER_APP => \"[project]/node_modules/.pnpm/next@16.1.6_@babel+core@7.2_4d12a90c26dc6df3da6e76e4da4695e2/node_modules/next/app.js [ssr] (ecmascript)\" } [ssr] (ecmascript)").exports

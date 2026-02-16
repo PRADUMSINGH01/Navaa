@@ -1,0 +1,251 @@
+[00:00:05.134] Server  WARN    ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:05.853] Server  LOG     ✓ Ready in 4.2s
+[00:00:22.164] Server  LOG     ○ Compiling / ...
+[00:00:32.602] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:00:35.650] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:38.244] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1614886137484-30d3f1f86ff0?q=80&w=800&auto=format&fit=crop" 404
+[00:00:43.308] Server  ERROR   ⨯ "upstream image response timed out for" "https://images.unsplash.com/photo-1614886137484-30d3f1f86ff0?q=80&w=600&auto=format&fit=crop"
+[00:00:54.188] Server  LOG     ○ Compiling /shop ...
+[00:01:03.739] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:01:06.519] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:01:11.138] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:14.793] Server  LOG     ✓ Finished writing to filesystem cache in 12.5s
+[00:01:17.601] Browser WARN    [2026-02-16T02:48:46.326Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:18.449] Browser WARN    [2026-02-16T02:48:47.174Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:19.157] Browser WARN    [2026-02-16T02:48:47.863Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:20.456] Browser WARN    [2026-02-16T02:48:49.208Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:23.313] Browser WARN    [2026-02-16T02:48:52.071Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:26.022] Browser WARN    [2026-02-16T02:48:54.773Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:27.868] Server  LOG     ✓ Finished filesystem cache database compaction in 13.1s
+[00:01:28.426] Server  LOG     ✓ Finished writing to filesystem cache in 11.6s
+[00:01:28.850] Browser WARN    [2026-02-16T02:48:57.601Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:40.217] Browser WARN    [2026-02-16T02:49:08.973Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:01:50.326] Browser WARN    [2026-02-16T02:49:19.077Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:13.091] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:02:14.658] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:02:17.125] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:31.538] Browser WARN    [2026-02-16T02:50:00.293Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:32.123] Browser WARN    [2026-02-16T02:50:00.881Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:32.953] Browser WARN    [2026-02-16T02:50:01.711Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:36.879] Browser WARN    [2026-02-16T02:50:02.839Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:36.879] Browser WARN    [2026-02-16T02:50:05.005Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:39.939] Browser WARN    [2026-02-16T02:50:08.686Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:43.279] Browser WARN    [2026-02-16T02:50:11.681Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:51.475] Browser WARN    [2026-02-16T02:50:20.221Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:02:59.636] Browser WARN    [2026-02-16T02:50:28.384Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:03:13.680] Browser WARN    [2026-02-16T02:50:42.431Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:03:50.960] Browser WARN    [2026-02-16T02:51:19.714Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:04:28.232] Browser WARN    [2026-02-16T02:51:56.900Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:05:50.232] Browser WARN    [2026-02-16T02:53:18.980Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:06:45.419] Server  LOG     ✓ Compiled in 2.8s
+[00:06:52.722] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:52.958] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:53.297] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:53.593] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:53.831] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:54.069] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:54.333] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:54.663] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:54.967] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:55.309] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:55.509] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:55.807] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:56.764] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:57.088] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:57.396] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:57.602] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:58.268] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:58.641] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:06:58.976] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:06:59.238] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:00.069] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:00.404] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:02.141] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:02.686] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:04.121] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:04.700] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:05.710] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:06.267] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:08.695] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:09.413] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:10.889] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:11.270] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:11.493] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:11.852] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:12.879] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:13.364] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:13.614] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:13.965] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:14.880] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:15.221] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:15.566] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:16.709] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:17.017] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:17.340] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:17.589] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:07:17.851] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:07:20.311] Browser WARN    [2026-02-16T02:54:48.591Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:02.242] Browser WARN    [2026-02-16T02:55:30.244Z]  @firebase/firestore: Firestore (12.9.0): WebChannelConnection RPC 'Write' stream 0x8d8d2c62 transport errored. Name: undefined Message: undefined
+[00:08:02.242] Browser WARN    [2026-02-16T02:55:30.258Z]  @firebase/firestore: Firestore (12.9.0): WebChannelConnection RPC 'Write' stream 0x8d8d2c63 transport errored. Name: undefined Message: undefined
+[00:08:09.103] Browser WARN    [2026-02-16T02:55:32.097Z]  @firebase/firestore: Firestore (12.9.0): WebChannelConnection RPC 'Write' stream 0x8d8d2c64 transport errored. Name: undefined Message: undefined
+[00:08:13.639] Browser WARN    [2026-02-16T02:55:39.245Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:13.640] Browser WARN    [2026-02-16T02:55:39.923Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:15.239] Browser WARN    [2026-02-16T02:55:43.082Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:15.240] Browser WARN    [2026-02-16T02:55:43.871Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:22.366] Browser WARN    [2026-02-16T02:55:46.241Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:24.299] Browser WARN    [2026-02-16T02:55:52.397Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:29.116] Browser WARN    [2026-02-16T02:55:57.801Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:08:34.804] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:08:35.786] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:08:39.517] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:56.099] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:08:57.141] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:09:02.182] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:27.121] Browser WARN    [2026-02-16T02:56:55.877Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:27.848] Browser WARN    [2026-02-16T02:56:56.602Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:28.608] Browser WARN    [2026-02-16T02:56:57.362Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:30.230] Browser WARN    [2026-02-16T02:56:58.348Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:33.236] Browser WARN    [2026-02-16T02:57:01.754Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:36.760] Browser WARN    [2026-02-16T02:57:05.512Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:41.416] Browser WARN    [2026-02-16T02:57:10.172Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:44.936] Server  LOG     ○ Compiling /seed ...
+[00:09:50.505] Browser WARN    [2026-02-16T02:57:17.921Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:09:54.714] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:04.043] Server  LOG     ✓ Finished writing to filesystem cache in 11.1s
+[00:10:07.084] Browser WARN    [2026-02-16T02:57:35.839Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:07.763] Browser WARN    [2026-02-16T02:57:36.518Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:08.866] Browser WARN    [2026-02-16T02:57:37.622Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:10.495] Browser WARN    [2026-02-16T02:57:39.245Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:13.476] Browser WARN    [2026-02-16T02:57:42.233Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:15.742] Browser WARN    [2026-02-16T02:57:44.489Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:21.765] Browser WARN    [2026-02-16T02:57:49.902Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:27.825] Browser WARN    [2026-02-16T02:57:56.571Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:41.265] Browser WARN    [2026-02-16T02:58:10.009Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:10:58.925] Browser WARN    [2026-02-16T02:58:27.672Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:11:18.041] Browser WARN    [2026-02-16T02:58:46.793Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:12:02.229] Browser WARN    [2026-02-16T02:59:30.887Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:12:41.157] Browser WARN    [2026-02-16T03:00:09.915Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:13:40.234] Browser WARN    [2026-02-16T03:01:08.110Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:13:46.038] Server  LOG     ✓ Compiled in 2.4s
+[00:14:01.457] Server  LOG     ✓ Compiled in 1545ms
+[00:14:37.291] Browser WARN    [2026-02-16T03:02:05.247Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:16.235] Browser WARN    [2026-02-16T03:02:44.006Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:36.509] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:42.465] Browser WARN    [2026-02-16T03:03:11.222Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:42.994] Browser WARN    [2026-02-16T03:03:11.746Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:44.262] Browser WARN    [2026-02-16T03:03:13.007Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:46.057] Browser WARN    [2026-02-16T03:03:14.804Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:48.060] Browser WARN    [2026-02-16T03:03:16.803Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:54.344] Browser ERROR   Full error: {}
+[00:15:54.609] Browser WARN    [2026-02-16T03:03:23.364Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:15:58.238] Browser WARN    [2026-02-16T03:03:26.997Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:16:09.320] Browser WARN    [2026-02-16T03:03:37.549Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:16:18.234] Browser WARN    [2026-02-16T03:03:46.824Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:16:28.227] Browser WARN    [2026-02-16T03:03:55.985Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:16:55.265] Browser WARN    [2026-02-16T03:04:23.281Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:17:15.249] Browser WARN    [2026-02-16T03:04:43.845Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:17:48.242] Browser WARN    [2026-02-16T03:05:16.878Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:18:48.561] Browser WARN    [2026-02-16T03:06:16.868Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:19:32.237] Browser WARN    [2026-02-16T03:07:00.842Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:20:54.234] Browser WARN    [2026-02-16T03:08:22.865Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:21:59.235] Browser WARN    [2026-02-16T03:09:27.059Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:22:55.655] Server  LOG     ✓ Compiled in 2.3s
+[00:23:20.229] Browser WARN    [2026-02-16T03:10:48.270Z]  @firebase/firestore: Firestore (12.9.0): Database '(default)' not found. Please check your project configuration.
+[00:23:52.680] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:57.100] Browser ERROR   Full error: {}
+[00:27:21.360] Browser ERROR   Full error: {}
+[00:30:26.358] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:43.120] Browser ERROR   Full error: {}
+[00:31:45.549] Browser ERROR   Full error: {}
+[00:31:46.067] Browser ERROR   Full error: {}
+[00:31:46.568] Browser ERROR   Full error: {}
+[00:32:55.472] Server  LOG     ✓ Compiled in 1394ms
+[00:33:51.899] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:33:52.887] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:34:21.149] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:59.528] Server  LOG     ✓ Finished writing to filesystem cache in 14.5s
+[00:35:01.965] Server  LOG     ✓ Compiled in 17s
+[00:35:19.408] Server  LOG     ✓ Finished writing to filesystem cache in 17.0s
+[00:35:40.270] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:35:50.171] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1614886137484-30d3f1f86ff0?q=80&w=600&auto=format&fit=crop" 404
+[00:35:51.226] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1614886137484-30d3f1f86ff0?q=80&w=800&auto=format&fit=crop" 404
+[00:36:02.089] Server  ERROR   Error fetching categories: Error: 5 NOT_FOUND: 
+[00:36:02.550] Server  ERROR   Error fetching products: Error: 5 NOT_FOUND: 
+[00:36:02.829] Server  LOG     ✓ Compiled in 1706ms
+[00:36:25.798] Server  ERROR   ⨯ "upstream image response timed out for" "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=2020&auto=format&fit=crop"
+[00:36:26.768] Server  LOG     ✓ Finished writing to filesystem cache in 15.4s
+[00:36:30.872] Server  ERROR   Error: "url" parameter is valid but upstream response timed out
+[00:36:41.900] Server  ERROR   ⨯ "upstream image response timed out for" "https://images.unsplash.com/photo-1529139574466-a302d27f60d0?q=80&w=2069&auto=format&fit=crop"
+[00:36:50.812] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:36:56.540] Browser WARN    Image with src "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:37:00.370] Browser WARN    Image with src "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:37:00.370] Browser WARN    Image with src "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:37:00.370] Browser WARN    Image with src "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:37:08.120] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1000&auto=format&fit=crop" 404
+[00:37:22.788] Browser WARN    Image with src "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:37:32.958] Browser WARN    Image with src "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:37:41.180] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:37:51.210] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:01.233] Browser WARN    Image with src "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:38:01.233] Browser WARN    Image with src "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:38:01.233] Browser WARN    Image with src "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:38:01.233] Browser WARN    Image with src "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:38:01.233] Browser WARN    Image with src "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:38:01.233] Browser WARN    Image with src "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:43:38.482] Server  LOG     ✓ Compiled in 5.8s
+[00:44:51.552] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:45:14.942] Server  LOG     ✓ Compiled in 1214ms
+[00:45:44.766] Server  LOG     ✓ Compiled in 1677ms
+[00:46:49.593] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:47:09.156] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1000&auto=format&fit=crop" 404
+[00:47:30.872] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:47:37.604] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1000&auto=format&fit=crop" 404
+[00:47:37.624] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:47:51.023] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:51:56.571] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1000&auto=format&fit=crop" 404
+[00:52:18.457] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:30.089] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:34.942] Browser WARN    Image with src "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:52:35.107] Browser WARN    Image with src "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:52:35.320] Browser WARN    Image with src "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:52:35.484] Browser WARN    Image with src "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:52:36.269] Browser WARN    Image with src "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:52:47.081] Browser WARN    Image with src "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:53:16.076] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:53:17.339] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1000&auto=format&fit=crop" 404
+[00:53:41.755] Server  ERROR   ⨯ "upstream image response timed out for" "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1000&auto=format&fit=crop"
+[00:53:42.622] Server  ERROR   ⨯ "upstream image response timed out for" "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1000&auto=format&fit=crop"
+[00:53:48.251] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:53:48.485] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=1000&auto=format&fit=crop" 404
+[00:53:55.091] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:00.969] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:03.711] Browser WARN    Image with src "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:03.711] Browser WARN    Image with src "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=1000&auto=format&fit=crop" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:54:03.711] Browser WARN    Image with src "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:03.711] Browser WARN    Image with src "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:04.214] Browser WARN    Image with src "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:04.215] Browser WARN    Image with src "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:04.215] Browser WARN    Image with src "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:04.279] Browser WARN    Image with src "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:55:52.744] Server  LOG     ✓ Compiled in 3.9s
+[00:56:50.995] Server  LOG     ✓ Finished writing to filesystem cache in 36.6s
+[00:56:52.377] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=600" 404
+[00:56:52.496] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1583391733956-6c78276477e2?q=80&w=600" 404
+[00:56:52.654] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1614886137484-30d3f1f86ff0?q=80&w=600&auto=format&fit=crop" 404
+[00:57:09.629] Server  ERROR   ⨯ "upstream image response failed for" "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" 404
+[00:57:45.687] Server  LOG     ✓ Compiled in 9.6s
+[00:58:23.329] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:59:11.035] Server  LOG     ✓ Compiled in 3.9s
+[00:59:17.705] Server  LOG     ✓ Finished writing to filesystem cache in 41s
+[00:59:22.684] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:59:25.678] Browser WARN    Image with src "https://images.unsplash.com/photo-1623608753234-58673a901031?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:59:25.678] Browser WARN    Image with src "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:59:25.678] Browser WARN    Image with src "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:59:25.678] Browser WARN    Image with src "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:59:25.678] Browser WARN    Image with src "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:59:25.678] Browser WARN    Image with src "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=1000&auto=format&fit=crop" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:59:25.817] Browser WARN    Image with src "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=1000&auto=format&fit=crop" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[01:03:21.673] Server  LOG     ✓ Compiled in 1400ms
+[01:03:40.739] Server  LOG     ✓ Finished filesystem cache database compaction in 14.9s

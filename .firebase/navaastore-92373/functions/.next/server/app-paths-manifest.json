@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/account/page": "app/account/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/categories/route": "app/api/categories/route.js",
+  "/api/products/route": "app/api/products/route.js",
+  "/api/user/addresses/route": "app/api/user/addresses/route.js",
+  "/api/user/orders/route": "app/api/user/orders/route.js",
+  "/api/user/profile/route": "app/api/user/profile/route.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/seed/page": "app/seed/page.js",
+  "/shop/page": "app/shop/page.js"
+}

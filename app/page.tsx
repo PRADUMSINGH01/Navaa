@@ -1,5 +1,5 @@
 import { HeroCarousel } from "@/components/home/HeroCarousel";
-
+import { MainFilterFeed } from "@/components/home/MainFilterFeed";
 import { CategoryGrid } from "@/components/home/CategoryGrid";
 import { FeaturedBanner } from "@/components/home/FeaturedBanner";
 import { Newsletter } from "@/components/home/Newsletter";
@@ -16,17 +16,10 @@ export default async function Home() {
   ]);
 
   return (
-    <main className="min-h-screen bg-[#fefcfa]">
+    <main className="min-h-screen bg-background">
       <HeroCarousel />
 
-
-      <ProductShowcase
-        title="New Arrivals"
-        subtitle="Fresh from the loom, crafted for elegance."
-        products={newArrivalsData.products}
-        badgeText="Just Launched"
-        viewAllLink="/shop?sort=newest"
-      />
+      <MainFilterFeed />
 
       <CategoryGrid />
 

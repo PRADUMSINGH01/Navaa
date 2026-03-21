@@ -67,7 +67,7 @@ export function ProductShowcase({
     if (!products || products.length === 0) return null;
 
     return (
-        <section className="py-16 md:py-24 bg-[#fefcfa] relative overflow-hidden border-b border-rose-50/50 last:border-0">
+        <section className="py-16 md:py-24 bg-background relative overflow-hidden">
             {/* Background Decor - vary slightly or keep subtle */}
             <div className="absolute top-1/2 left-0 w-64 h-64 bg-rose-50 rounded-full blur-3xl opacity-40 -translate-y-1/2 -translate-x-1/2 pointer-events-none" />
 
@@ -80,11 +80,11 @@ export function ProductShowcase({
                                 {badgeText}
                             </span>
                         )}
-                        <h2 className="text-3xl md:text-5xl font-serif font-medium text-gray-900 leading-tight">
+                        <h2 className="text-3xl md:text-5xl font-serif font-medium text-on-surface leading-tight tracking-[-0.02em]">
                             {title}
                         </h2>
-                        <div className="h-1 w-20 bg-gradient-to-r from-rose-400 to-orange-300 rounded-full mt-4 mx-auto md:mx-0" />
-                        <p className="text-gray-500 mt-3 font-serif italic">{subtitle}</p>
+                        <div className="h-1 w-20 bg-gradient-to-r from-primary to-primary-container rounded-full mt-4 mx-auto md:mx-0" />
+                        <p className="text-on-surface/80 mt-3 font-serif italic">{subtitle}</p>
                     </div>
 
                     {/* Desktop scroll arrows */}
@@ -92,14 +92,14 @@ export function ProductShowcase({
                         <button
                             onClick={() => scroll("left")}
                             disabled={!canScrollLeft}
-                            className="w-12 h-12 rounded-full border border-rose-100 bg-white flex items-center justify-center text-rose-400 hover:border-rose-300 hover:text-rose-600 hover:bg-rose-50 transition-all disabled:opacity-30 disabled:cursor-not-allowed shadow-sm hover:shadow-md"
+                            className="w-12 h-12 rounded-full border hairline-ghost-border bg-surface-container-lowest flex items-center justify-center text-on-surface hover:text-primary hover:bg-surface-container-low transition-all disabled:opacity-30 disabled:cursor-not-allowed"
                         >
                             <ChevronLeft className="w-5 h-5" />
                         </button>
                         <button
                             onClick={() => scroll("right")}
                             disabled={!canScrollRight}
-                            className="w-12 h-12 rounded-full border border-rose-100 bg-white flex items-center justify-center text-rose-400 hover:border-rose-300 hover:text-rose-600 hover:bg-rose-50 transition-all disabled:opacity-30 disabled:cursor-not-allowed shadow-sm hover:shadow-md"
+                            className="w-12 h-12 rounded-full border hairline-ghost-border bg-surface-container-lowest flex items-center justify-center text-on-surface hover:text-primary hover:bg-surface-container-low transition-all disabled:opacity-30 disabled:cursor-not-allowed"
                         >
                             <ChevronRight className="w-5 h-5" />
                         </button>
@@ -124,7 +124,7 @@ export function ProductShowcase({
                                 href={`/shop/${product.slug}`}
                                 className="group flex-shrink-0 w-[260px] md:w-[300px] snap-start"
                             >
-                                <div className="relative p-3 bg-white rounded-[24px] border border-rose-100 shadow-sm transition-all duration-500 hover:shadow-xl hover:border-rose-200">
+                                <div className="relative p-3 bg-surface-container-low rounded-[24px] transition-all duration-500 hover:bg-surface-container-lowest hover:ambient-shadow group">
 
                                     {/* Image Container with Arched Top */}
                                     <div className="relative aspect-[3/4] overflow-hidden bg-rose-50"
@@ -146,9 +146,9 @@ export function ProductShowcase({
                                         )}
 
                                         {/* Hover Actions Overlay */}
-                                        <div className="absolute inset-x-0 bottom-0 p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-20 bg-gradient-to-t from-white/95 via-white/80 to-transparent pt-12">
+                                        <div className="absolute inset-x-0 bottom-0 p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-20 bg-gradient-to-t from-surface-container-lowest/95 via-surface-container-lowest/80 to-transparent pt-12">
                                             <button
-                                                className="w-full py-3 bg-gray-900 text-white rounded-xl text-xs font-bold uppercase tracking-widest hover:bg-rose-600 transition-colors flex items-center justify-center gap-2 shadow-lg"
+                                                className="w-full py-3 bg-on-surface text-white rounded-xl text-[10px] font-bold uppercase tracking-widest hover:bg-primary transition-colors flex items-center justify-center gap-2 ambient-shadow"
                                                 onClick={(e) => {
                                                     e.preventDefault();
                                                     // TODO: Quick add
@@ -162,11 +162,11 @@ export function ProductShowcase({
 
                                     {/* Product Details */}
                                     <div className="pt-4 pb-2 px-1 text-center">
-                                        <h3 className="font-serif text-lg text-gray-900 truncate group-hover:text-rose-600 transition-colors">
+                                        <h3 className="font-serif text-lg text-on-surface truncate group-hover:text-primary transition-colors">
                                             {product.name}
                                         </h3>
                                         <div className="flex items-center justify-center gap-3 mt-1.5">
-                                            <span className="text-sm font-bold text-gray-900">₹{displayPrice}</span>
+                                            <span className="text-sm font-bold text-on-surface tracking-[0.01em]">₹{displayPrice}</span>
                                             {displayOriginalPrice && (
                                                 <span className="text-xs text-gray-400 line-through decoration-rose-300">₹{displayOriginalPrice}</span>
                                             )}
@@ -182,14 +182,14 @@ export function ProductShowcase({
                         href={viewAllLink}
                         className="flex-shrink-0 w-[200px] md:w-[240px] snap-start flex items-center justify-center"
                     >
-                        <div className="w-full aspect-[3/4] rounded-[24px] border-2 border-dashed border-rose-200 flex flex-col items-center justify-center text-center p-6 hover:bg-rose-50 hover:border-rose-300 transition-all group cursor-pointer bg-white/50">
+                        <div className="w-full aspect-[3/4] rounded-[24px] border hairline-ghost-border flex flex-col items-center justify-center text-center p-6 hover:bg-surface-container-lowest transition-all group cursor-pointer bg-surface-container-low">
                             <div className="w-14 h-14 rounded-full bg-white shadow-md flex items-center justify-center mb-4 group-hover:scale-110 group-hover:shadow-lg transition-all duration-300">
-                                <ChevronRight className="w-6 h-6 text-rose-500" />
+                                <ChevronRight className="w-6 h-6 text-primary" />
                             </div>
-                            <h3 className="font-serif text-lg font-medium text-gray-900 group-hover:text-rose-600 transition-colors">
+                            <h3 className="font-serif text-lg font-medium text-on-surface group-hover:text-primary transition-colors">
                                 View All
                             </h3>
-                            <p className="text-xs text-rose-400 mt-1 font-medium uppercase tracking-wider">
+                            <p className="text-xs text-primary-container mt-1 font-medium uppercase tracking-wider">
                                 Discover More
                             </p>
                         </div>

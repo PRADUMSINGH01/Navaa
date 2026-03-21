@@ -6,34 +6,48 @@ import Autoplay from "embla-carousel-autoplay";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
+import Image from "next/image";
 
 const slides = [
     {
         id: 1,
-        title: "Monsoon Edit '25",
-        subtitle: "Handloom silks & breathable cottons for the season",
-        cta: "Shop Now",
-        link: "/shop?sort=newest",
-        gradient: "from-rose-900/80 via-rose-800/40 to-transparent",
-        bg: "bg-gradient-to-br from-rose-100 via-orange-50 to-amber-50",
+        title: "Traditional Elegance",
+        subtitle: "The finest hand-picked Kurties for your daily statement",
+        cta: "Shop Kurties",
+        link: "/shop?category=Kurti",
+        gradient: "from-on-surface/80 via-on-surface/40 to-transparent",
+        bg: "bg-gradient-to-br from-surface-container-low to-background",
+        image: "/images/banners/banner_kurti.png",
     },
     {
         id: 2,
-        title: "Artisan Kurtas",
-        subtitle: "Block-printed elegance from Rajasthan's finest weavers",
-        cta: "Explore",
-        link: "/shop?category=Kurtis",
-        gradient: "from-gray-900/80 via-gray-800/40 to-transparent",
-        bg: "bg-gradient-to-br from-amber-100 via-rose-50 to-orange-50",
+        title: "Campus Ready",
+        subtitle: "Breathable and airy college student kurties",
+        cta: "Explore College Wear",
+        link: "/shop?tags=College%20Wear",
+        gradient: "from-on-surface/80 via-on-surface/40 to-transparent",
+        bg: "bg-surface-container-lowest",
+        image: "/images/banners/banner_college.png",
     },
     {
         id: 3,
-        title: "Everyday Luxe",
-        subtitle: "From desk to dinner — pieces that travel with you",
-        cta: "View Collection",
-        link: "/shop",
-        gradient: "from-rose-950/80 via-rose-900/30 to-transparent",
-        bg: "bg-gradient-to-br from-pink-100 via-rose-50 to-amber-50",
+        title: "Effortless Bottoms",
+        subtitle: "Pants and plazos tailored for all-day comfort",
+        cta: "View Bottoms",
+        link: "/shop?category=Pant",
+        gradient: "from-on-surface/80 via-on-surface/40 to-transparent",
+        bg: "bg-surface-container-low",
+        image: "/images/banners/banner_bottoms.png",
+    },
+    {
+        id: 4,
+        title: "Modern Shirts",
+        subtitle: "Sophisticated ethnic shirts for the modern wardrobe",
+        cta: "Shop Shirts",
+        link: "/shop?category=Shirt",
+        gradient: "from-on-surface/80 via-on-surface/40 to-transparent",
+        bg: "bg-background",
+        image: "/images/banners/banner_shirt.png",
     },
 ];
 
@@ -76,6 +90,16 @@ export function HeroCarousel() {
                                 slide.bg
                             )}
                         >
+                            {slide.image && (
+                                <Image 
+                                    src={slide.image}
+                                    alt={slide.title}
+                                    fill
+                                    className="object-cover"
+                                    priority={slide.id === 1}
+                                />
+                            )}
+                            
                             {/* Decorative pattern */}
                             <div className="absolute inset-0 opacity-[0.03]"
                                 style={{
@@ -92,17 +116,17 @@ export function HeroCarousel() {
                                         style={{ animationDelay: "100ms", animationFillMode: "forwards" }}>
                                         Navaa Store
                                     </p>
-                                    <h2 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white md:text-gray-900 mb-4 leading-[1.1] opacity-0 animate-fade-in-up"
+                                    <h2 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white md:text-on-surface mb-4 leading-[1.1] opacity-0 animate-fade-in-up"
                                         style={{ animationDelay: "250ms", animationFillMode: "forwards" }}>
                                         {slide.title}
                                     </h2>
-                                    <p className="text-base md:text-lg text-white/80 md:text-gray-600 font-light mb-8 max-w-md opacity-0 animate-fade-in-up"
+                                    <p className="text-base md:text-lg text-white/80 md:text-on-surface/70 font-light mb-8 max-w-md opacity-0 animate-fade-in-up"
                                         style={{ animationDelay: "400ms", animationFillMode: "forwards" }}>
                                         {slide.subtitle}
                                     </p>
                                     <Link
                                         href={slide.link}
-                                        className="inline-block px-8 py-3.5 bg-gray-900 text-white text-sm font-semibold uppercase tracking-widest rounded-full hover:bg-rose-600 transition-all opacity-0 animate-fade-in-up hover:scale-105 duration-300 shadow-lg"
+                                        className="inline-block px-8 py-3.5 bg-gradient-to-r from-primary to-primary-container text-white text-sm font-semibold uppercase tracking-widest rounded-full hover:opacity-90 transition-all opacity-0 animate-fade-in-up hover:scale-105 duration-300 shadow-none border-0"
                                         style={{ animationDelay: "550ms", animationFillMode: "forwards" }}
                                     >
                                         {slide.cta}
@@ -117,7 +141,7 @@ export function HeroCarousel() {
             {/* Navigation Arrows */}
             <button
                 onClick={scrollPrev}
-                className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm border border-rose-100 shadow-md hover:bg-white text-gray-600 hover:text-rose-600 transition-all opacity-0 group-hover:opacity-100 hidden md:flex items-center justify-center z-10"
+                className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm border hairline-ghost-border shadow-md hover:bg-surface-container-lowest text-on-surface hover:text-primary transition-all opacity-0 group-hover:opacity-100 hidden md:flex items-center justify-center z-10"
                 aria-label="Previous slide"
             >
                 <ChevronLeft className="w-5 h-5" />
@@ -125,7 +149,7 @@ export function HeroCarousel() {
 
             <button
                 onClick={scrollNext}
-                className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/90 backdrop-blur-sm border border-rose-100 shadow-md hover:bg-white text-gray-600 hover:text-rose-600 transition-all opacity-0 group-hover:opacity-100 hidden md:flex items-center justify-center z-10"
+                className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm border hairline-ghost-border shadow-md hover:bg-surface-container-lowest text-on-surface hover:text-primary transition-all opacity-0 group-hover:opacity-100 hidden md:flex items-center justify-center z-10"
                 aria-label="Next slide"
             >
                 <ChevronRight className="w-5 h-5" />
@@ -140,8 +164,8 @@ export function HeroCarousel() {
                         className={cn(
                             "h-2 rounded-full transition-all duration-300",
                             index === selectedIndex
-                                ? "bg-rose-500 w-8 shadow-sm"
-                                : "bg-gray-900/20 w-2 hover:bg-gray-900/40"
+                                ? "bg-primary w-8 shadow-sm"
+                                : "bg-on-surface/20 w-2 hover:bg-on-surface/40"
                         )}
                         aria-label={`Go to slide ${index + 1}`}
                     />

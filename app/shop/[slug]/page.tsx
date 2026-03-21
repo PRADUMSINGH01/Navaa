@@ -69,9 +69,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
     if (!product) {
         return (
-            <div className="min-h-screen flex flex-col items-center justify-center bg-[#fefcfa]">
-                <h1 className="text-2xl font-serif text-gray-900 mb-4">Product Not Found</h1>
-                <Link href="/shop" className="text-rose-500 hover:underline">
+            <div className="min-h-screen flex flex-col items-center justify-center bg-background">
+                <h1 className="text-2xl font-serif text-on-surface mb-4">Product Not Found</h1>
+                <Link href="/shop" className="text-primary hover:underline">
                     Back to Shop
                 </Link>
             </div>
@@ -79,13 +79,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     }
 
     return (
-        <div className="min-h-screen bg-white">
+        <div className="min-h-screen bg-background">
             {/* Header / Nav Area */}
-            <div className="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-rose-100">
-                <div className="container mx-auto px-4 h-16 flex items-center">
+            <div className="sticky top-16 z-40 bg-background/90 backdrop-blur-xl border-b hairline-ghost-border">
+                <div className="container mx-auto px-4 h-14 flex items-center">
                     <Link
                         href="/shop"
-                        className="flex items-center gap-2 text-sm font-medium text-gray-500 hover:text-rose-600 transition-colors"
+                        className="flex items-center gap-2 text-sm font-medium text-on-surface/70 hover:text-primary transition-colors"
                     >
                         <ArrowLeft className="w-4 h-4" />
                         Back to Shop
@@ -99,8 +99,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 </Suspense>
 
                 {/* Related Products Section */}
-                <div className="mt-24 border-t border-gray-100 pt-16">
-                    <h2 className="text-2xl md:text-3xl font-serif font-bold text-gray-900 mb-8 text-center">
+                <div className="mt-24 border-t hairline-ghost-border pt-16">
+                    <h2 className="text-2xl md:text-3xl font-serif font-medium text-on-surface mb-8 text-center tracking-tight">
                         You May Also Like
                     </h2>
                     <Suspense fallback={<div className="h-64 flex items-center justify-center">Loading recommendations...</div>}>

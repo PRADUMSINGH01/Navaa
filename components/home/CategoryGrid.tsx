@@ -44,7 +44,7 @@ export async function CategoryGrid() {
     const categories = dbCategories.length > 0 ? dbCategories : defaultCategories;
 
     return (
-        <section className="py-20 md:py-28 bg-[#fdfbf7] relative overflow-hidden">
+        <section className="py-20 md:py-28 bg-background relative overflow-hidden">
             {/* Decorative Background Elements */}
             <div className="absolute top-0 left-0 w-64 h-64 bg-rose-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob" />
             <div className="absolute top-0 right-0 w-64 h-64 bg-orange-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000" />
@@ -53,13 +53,13 @@ export async function CategoryGrid() {
             <div className="container mx-auto px-4 relative z-10">
                 {/* Header */}
                 <div className="text-center mb-16 space-y-4">
-                    <span className="inline-block py-1 px-3 rounded-full bg-rose-50 text-rose-600 text-[10px] font-bold tracking-[0.2em] uppercase border border-rose-100">
+                    <span className="inline-block py-1 px-3 rounded-full bg-surface-container-low text-primary text-[10px] font-bold tracking-[0.2em] uppercase border hairline-ghost-border">
                         Jaipur Edit
                     </span>
-                    <h2 className="text-4xl md:text-6xl font-serif font-medium text-gray-900 leading-tight">
-                        The <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 to-orange-500">Royal</span> Collection
+                    <h2 className="text-4xl md:text-6xl font-serif font-medium text-on-surface leading-tight tracking-[-0.02em]">
+                        The <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Royal</span> Collection
                     </h2>
-                    <p className="max-w-md mx-auto text-gray-500 italic font-serif">
+                    <p className="max-w-md mx-auto text-on-surface/80 italic font-serif">
                         Inspired by the timeless architecture of the Hawa Mahal
                     </p>
                 </div>
@@ -76,7 +76,7 @@ export async function CategoryGrid() {
                             <div className="relative w-full aspect-[3/4.5] transition-all duration-500 hover:-translate-y-2">
 
                                 {/* 1. The Decorative Border/Frame (Behind) */}
-                                <div className="absolute inset-0 bg-white rounded-[2rem] border border-rose-100 shadow-sm group-hover:shadow-rose-200/50 group-hover:border-rose-200 transition-all duration-500"></div>
+                                <div className="absolute inset-0 bg-surface-container-lowest rounded-[2rem] border hairline-ghost-border ambient-shadow transition-all duration-500 group-hover:bg-surface-container-low"></div>
 
                                 {/* 2. The Inner Image Container with Arch */}
                                 <div className="absolute inset-3 bottom-12 overflow-hidden bg-rose-50"
@@ -109,14 +109,14 @@ export async function CategoryGrid() {
 
                                 {/* 3. Label Section (Bottom) */}
                                 <div className="absolute bottom-0 left-0 right-0 h-12 flex items-center justify-center">
-                                    <h3 className="text-lg font-serif font-bold text-gray-800 group-hover:text-rose-600 transition-colors">
+                                    <h3 className="text-lg font-serif font-bold text-on-surface group-hover:text-primary transition-colors">
                                         {cat.name}
                                     </h3>
                                 </div>
 
                                 {/* 4. Floating 'Cusp' decorative element at top of arch */}
-                                <div className="absolute top-2 left-1/2 -translate-x-1/2 w-8 h-8 bg-white rotate-45 transform translate-y-1/2 z-30 shadow-sm group-hover:shadow-md transition-shadow">
-                                    <div className="absolute inset-1.5 border border-rose-200"></div>
+                                <div className="absolute top-2 left-1/2 -translate-x-1/2 w-8 h-8 bg-surface-container-lowest rotate-45 transform translate-y-1/2 z-30 shadow-sm group-hover:ambient-shadow transition-shadow">
+                                    <div className="absolute inset-1.5 border hairline-ghost-border"></div>
                                 </div>
                             </div>
                         </Link>
@@ -126,9 +126,9 @@ export async function CategoryGrid() {
                 {/* View All Button */}
                 <div className="text-center mt-12">
                     <Link href="/shop" className="inline-flex items-center gap-2 group">
-                        <span className="w-12 h-[1px] bg-rose-300 group-hover:w-16 transition-all duration-300"></span>
-                        <span className="text-rose-900 uppercase tracking-widest text-xs font-bold">View All Collections</span>
-                        <span className="w-12 h-[1px] bg-rose-300 group-hover:w-16 transition-all duration-300"></span>
+                        <span className="w-12 h-[1px] bg-primary-container group-hover:w-16 transition-all duration-300"></span>
+                        <span className="text-primary uppercase tracking-widest text-xs font-bold">View All Collections</span>
+                        <span className="w-12 h-[1px] bg-primary-container group-hover:w-16 transition-all duration-300"></span>
                     </Link>
                 </div>
             </div>

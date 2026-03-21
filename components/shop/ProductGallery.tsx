@@ -32,7 +32,7 @@ export function ProductGallery({ images, name }: ProductGalleryProps) {
       {/* Main Image Area */}
       <div
         ref={imageRef}
-        className="relative aspect-[3/4] w-full overflow-hidden rounded-xl cursor-crosshair group bg-white"
+        className="relative aspect-[3/4] w-full overflow-hidden rounded-[24px] cursor-crosshair group bg-surface-container-lowest border hairline-ghost-border"
         onMouseEnter={() => setShowZoom(true)}
         onMouseLeave={() => setShowZoom(false)}
         onMouseMove={handleMouseMove}
@@ -77,10 +77,10 @@ export function ProductGallery({ images, name }: ProductGalleryProps) {
             key={idx}
             onClick={() => setSelectedImage(idx)}
             className={cn(
-              "relative aspect-[3/4] overflow-hidden rounded-lg transition-all duration-300",
+              "relative aspect-[3/4] overflow-hidden rounded-xl transition-all duration-300 border hairline-ghost-border",
               selectedImage === idx
-                ? "ring-1 ring-gray-900 opacity-100"
-                : "opacity-70 hover:opacity-100"
+                ? "ring-2 ring-primary border-transparent opacity-100 ambient-shadow scale-[1.02]"
+                : "opacity-60 hover:opacity-100 hover:scale-[1.02]"
             )}
           >
             <Image

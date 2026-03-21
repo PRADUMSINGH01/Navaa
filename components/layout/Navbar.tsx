@@ -21,49 +21,64 @@ export function Navbar() {
 
     return (
         <>
-            <header className="sticky top-0 z-50 w-full border-b border-gray-100 bg-white/80 backdrop-blur-md hidden md:block">
-                <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-                    {/* Logo */}
-                    <Link href="/" className="text-2xl font-serif font-bold tracking-tight text-emerald-950">
-                        NAVAA
-                    </Link>
+            <header className="sticky top-0 z-50 w-full border-b hairline-ghost-border bg-background/90 backdrop-blur-md">
+                <div className="container mx-auto px-4 h-16 flex items-center justify-between relative">
+                    
+                    {/* Left: Desktop Navigation */}
+                    <div className="flex-1 flex items-center justify-start">
+                        <nav className="hidden md:flex items-center gap-4 lg:gap-6 text-xs lg:text-sm font-medium text-on-surface/80">
+                            <Link href="/" className="hover:text-primary transition-colors hidden xl:block">
+                                Home
+                            </Link>
+                            <Link href="/shop" className="hover:text-primary transition-colors font-bold text-primary">
+                                Shop All
+                            </Link>
+                            <Link href="/shop?tags=College%20Wear" className="hover:text-primary transition-colors">
+                                College Fit
+                            </Link>
+                            <Link href="/shop?tags=Long%20Kurti" className="hover:text-primary transition-colors">
+                                Long Kurti
+                            </Link>
+                            <Link href="/shop?category=Pant" className="hover:text-primary transition-colors">
+                                Pant
+                            </Link>
+                            <Link href="/shop?tags=Exclusive" className="hover:text-primary transition-colors">
+                                Exclusive
+                            </Link>
+                            <Link href="/about" className="hover:text-primary transition-colors hidden lg:block">
+                                Our Story
+                            </Link>
+                        </nav>
+                        <div className="md:hidden w-10"></div> {/* Mobile spacer to maintain center */}
+                    </div>
 
-                    {/* Desktop Navigation */}
-                    <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
-                        <Link href="/" className="hover:text-pink-600 transition-colors">
-                            Home
+                    {/* Center: Logo */}
+                    <div className="flex-shrink-0 flex items-center justify-center absolute left-1/2 -translate-x-1/2">
+                        <Link href="/" className="text-2xl font-serif font-bold tracking-tight text-primary">
+                            navaa.store
                         </Link>
-                        <Link href="/shop" className="hover:text-pink-600 transition-colors">
-                            Shop
-                        </Link>
-                        <Link href="/about" className="hover:text-pink-600 transition-colors">
-                            Our Story
-                        </Link>
-                    </nav>
+                    </div>
 
-                    {/* Icons */}
-                    <div className="flex items-center gap-4">
-                        <button className="p-2 hover:bg-pink-50 rounded-full transition-colors text-gray-600 hover:text-pink-600">
+                    {/* Right: Icons */}
+                    <div className="flex-1 flex items-center justify-end gap-2 md:gap-4">
+                        <button className="p-2 hover:bg-primary-container/20 rounded-full transition-colors text-on-surface hover:text-primary">
                             <Search className="w-5 h-5" />
                         </button>
 
-                        {/* User Profile / Login */}
-                        <div className="relative">
+                        {/* User Profile / Login (Hidden on mobile via flex/block config since it exists in Bottom Nav) */}
+                        <div className="relative hidden md:block">
                             {user ? (
                                 <button
                                     onClick={() => setIsProfileOpen(!isProfileOpen)}
-                                    className="p-2 hover:bg-pink-50 rounded-full transition-colors text-gray-600 hover:text-pink-600"
+                                    className="p-2 hover:bg-primary-container/20 rounded-full transition-colors text-on-surface hover:text-primary"
                                 >
                                     <User className="w-5 h-5" />
                                 </button>
                             ) : (
                                 <Link href="/auth/login">
-                                    <Button variant="ghost" size="sm" className="hidden lg:flex">
+                                    <Button variant="ghost" size="sm" className="hidden lg:flex text-on-surface">
                                         Login
                                     </Button>
-                                    <button className="p-2 lg:hidden hover:bg-pink-50 rounded-full transition-colors text-gray-600">
-                                        <User className="w-5 h-5" />
-                                    </button>
                                 </Link>
                             )}
 
@@ -107,14 +122,14 @@ export function Navbar() {
                             </AnimatePresence>
                         </div>
 
-                        {/* Cart */}
+                        {/* Cart (Hidden on mobile since it exists in Bottom Nav) */}
                         <button
                             onClick={toggleCart}
-                            className="p-2 hover:bg-pink-50 rounded-full transition-colors text-gray-600 hover:text-pink-600 relative"
+                            className="hidden md:flex p-2 hover:bg-primary-container/20 rounded-full transition-colors text-on-surface hover:text-primary relative"
                         >
                             <ShoppingBag className="w-5 h-5" />
                             {cartCount > 0 && (
-                                <span className="absolute top-0 right-0 w-4 h-4 bg-pink-600 text-white text-[10px] flex items-center justify-center rounded-full font-bold">
+                                <span className="absolute top-0 right-0 w-4 h-4 bg-primary text-surface-container-lowest text-[10px] flex items-center justify-center rounded-full font-bold">
                                     {cartCount}
                                 </span>
                             )}

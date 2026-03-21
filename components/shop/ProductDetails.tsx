@@ -99,38 +99,38 @@ export function ProductDetails({ product }: ProductDetailsProps) {
             >
                 {/* Breadcrumb / Category */}
                 <div className="mb-4">
-                    <span className="text-sm font-medium text-rose-500 tracking-wider uppercase bg-rose-50 px-3 py-1 rounded-full">
+                    <span className="text-xs font-bold text-primary tracking-widest uppercase bg-primary-container/20 px-3 py-1 rounded-full border hairline-ghost-border">
                         {product.category?.replace("-", " ")}
                     </span>
                 </div>
 
                 {/* Title */}
-                <h1 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 leading-tight mb-2">
+                <h1 className="text-4xl md:text-5xl font-serif font-medium text-on-surface leading-tight mb-2 tracking-[-0.02em]">
                     {product.name}
                 </h1>
 
                 {/* Rating Mockup */}
                 <div className="flex items-center gap-2 mb-6">
-                    <div className="flex text-amber-400">
+                    <div className="flex text-primary">
                         <Star className="w-4 h-4 fill-current" />
                         <Star className="w-4 h-4 fill-current" />
                         <Star className="w-4 h-4 fill-current" />
                         <Star className="w-4 h-4 fill-current" />
-                        <Star className="w-4 h-4 fill-current text-gray-200" />
+                        <Star className="w-4 h-4 fill-current text-on-surface/20 relative" />
                     </div>
                 </div>
 
                 {/* Price */}
-                <div className="flex items-baseline gap-4 mb-8 border-b border-gray-100 pb-8">
-                    <span className="text-3xl font-bold text-gray-900">
+                <div className="flex items-baseline gap-4 mb-8 border-b hairline-ghost-border pb-8">
+                    <span className="text-3xl font-serif font-medium text-on-surface">
                         ₹{numPrice.toLocaleString("en-IN")}
                     </span>
                     {numOriginal > numPrice && (
                         <>
-                            <span className="text-xl text-gray-400 line-through decoration-gray-300">
+                            <span className="text-xl text-on-surface/40 line-through decoration-outline-variant">
                                 ₹{numOriginal.toLocaleString("en-IN")}
                             </span>
-                            <span className="text-sm font-bold text-green-600 bg-green-50 px-2 py-1 rounded">
+                            <span className="text-xs font-bold text-on-surface bg-primary-container/20 px-2.5 py-1 rounded-full border hairline-ghost-border">
                                 Save {discount}%
                             </span>
                         </>
@@ -138,8 +138,8 @@ export function ProductDetails({ product }: ProductDetailsProps) {
                 </div>
 
                 {/* Description */}
-                <div className="prose prose-sm text-gray-600 mb-8 max-w-none">
-                    <p className="leading-relaxed">
+                <div className="prose prose-sm text-on-surface/80 mb-8 max-w-none font-sans">
+                    <p className="leading-relaxed tracking-[0.01em]">
                         {product.description || "Experience the elegance of traditional craftsmanship with this diverse piece. Perfect for festive occasions or casual chic, it combines comfort with style."}
                     </p>
                 </div>
@@ -147,10 +147,10 @@ export function ProductDetails({ product }: ProductDetailsProps) {
                 {/* Size Selector Mockup */}
                 <div className="mb-8">
                     <div className="flex justify-between items-center mb-3">
-                        <span className="font-semibold text-gray-900">Select Size</span>
+                        <span className="text-xs font-bold font-sans uppercase tracking-widest text-on-surface/70">Select Size</span>
                         <Dialog>
                             <DialogTrigger asChild>
-                                <button className="text-xs text-rose-500 underline underline-offset-2 hover:text-rose-600">Size Chart</button>
+                                <button className="text-[11px] font-bold text-primary uppercase tracking-wider hover:opacity-80 transition-opacity">Size Chart</button>
                             </DialogTrigger>
                             <DialogContent>
                                 <DialogHeader>
@@ -187,10 +187,10 @@ export function ProductDetails({ product }: ProductDetailsProps) {
                                 key={size}
                                 onClick={() => setSelectedSize(size)}
                                 className={cn(
-                                    "w-12 h-12 rounded-lg border flex items-center justify-center font-medium transition-all text-sm",
+                                    "w-12 h-12 rounded-lg flex items-center justify-center font-bold font-sans transition-all text-sm border",
                                     selectedSize === size
-                                        ? "border-rose-500 bg-rose-50 text-rose-700"
-                                        : "border-gray-200 text-gray-600 hover:border-gray-300 hover:bg-gray-50"
+                                        ? "border-primary bg-primary text-surface-container-lowest ambient-shadow scale-105"
+                                        : "hairline-ghost-border bg-surface-container-lowest text-on-surface hover:border-primary/30"
                                 )}
                             >
                                 {size}
@@ -204,26 +204,27 @@ export function ProductDetails({ product }: ProductDetailsProps) {
 
                 {/* Actions */}
                 <div className="flex gap-4 mb-10">
-                    <div className="flex items-center border border-gray-200 rounded-lg">
+                    <div className="flex items-center border hairline-ghost-border rounded-lg overflow-hidden bg-surface-container-lowest">
                         <button
                             onClick={() => setQuantity(Math.max(1, quantity - 1))}
-                            className="w-10 h-12 flex items-center justify-center text-gray-500 hover:bg-gray-50 hover:text-gray-900 transition-colors"
+                            className="w-12 h-12 flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors"
                         >
                             -
                         </button>
-                        <div className="w-10 h-12 flex items-center justify-center font-semibold text-gray-900 border-x border-gray-100">
+                        <div className="w-10 h-10 flex items-center justify-center font-bold text-on-surface border-x hairline-ghost-border">
                             {quantity}
                         </div>
                         <button
                             onClick={() => setQuantity(quantity + 1)}
-                            className="w-10 h-12 flex items-center justify-center text-gray-500 hover:bg-gray-50 hover:text-gray-900 transition-colors"
+                            className="w-12 h-12 flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors"
                         >
                             +
                         </button>
                     </div>
                     <Button
+                        variant="default"
                         onClick={handleAddToCart}
-                        className="flex-1 h-12 text-base bg-gray-900 hover:bg-gray-800 text-white rounded-lg gap-2 shadow-lg hover:shadow-xl transition-all"
+                        className="flex-1 h-12 text-base rounded-lg gap-2 shadow-sm hover:ambient-shadow hover:scale-[1.01] transition-all"
                     >
                         <ShoppingBag className="w-5 h-5" />
                         Add to Cart
@@ -231,14 +232,14 @@ export function ProductDetails({ product }: ProductDetailsProps) {
                 </div>
 
                 {/* Information Accordions */}
-                <div className="mt-4 border-t border-gray-100">
+                <div className="mt-4 border-t hairline-ghost-border">
                     <Accordion type="single" collapsible className="w-full">
-                        <AccordionItem value="details">
-                            <AccordionTrigger className="text-gray-800 hover:text-rose-600 hover:no-underline">
+                        <AccordionItem value="details" className="border-b hairline-ghost-border">
+                            <AccordionTrigger className="text-on-surface hover:text-primary hover:no-underline font-serif">
                                 Product Details
                             </AccordionTrigger>
                             <AccordionContent>
-                                <div className="text-gray-600 space-y-2 leading-relaxed">
+                                <div className="text-on-surface/80 space-y-2 leading-relaxed font-sans text-sm">
                                     <p>Crafted with precision and care, this {product.category?.replace("-", " ")} features:</p>
                                     <ul className="list-disc pl-5 space-y-1">
                                         <li>Premium quality fabric ensuring comfort and durability.</li>
@@ -249,42 +250,42 @@ export function ProductDetails({ product }: ProductDetailsProps) {
                                 </div>
                             </AccordionContent>
                         </AccordionItem>
-                        <AccordionItem value="care">
-                            <AccordionTrigger className="text-gray-800 hover:text-rose-600 hover:no-underline">
+                        <AccordionItem value="care" className="border-b hairline-ghost-border">
+                            <AccordionTrigger className="text-on-surface hover:text-primary hover:no-underline font-serif">
                                 Material & Care
                             </AccordionTrigger>
                             <AccordionContent>
-                                <div className="text-gray-600 space-y-2 leading-relaxed">
+                                <div className="text-on-surface/80 space-y-2 leading-relaxed font-sans text-sm">
                                     <p>To keep your garment looking its best:</p>
                                     <div className="grid grid-cols-2 gap-2 mt-2">
                                         <div className="flex items-center gap-2">
-                                            <span className="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>
+                                            <span className="w-1.5 h-1.5 bg-on-surface/40 rounded-full"></span>
                                             <span>Machine wash cold</span>
                                         </div>
                                         <div className="flex items-center gap-2">
-                                            <span className="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>
+                                            <span className="w-1.5 h-1.5 bg-on-surface/40 rounded-full"></span>
                                             <span>Do not bleach</span>
                                         </div>
                                         <div className="flex items-center gap-2">
-                                            <span className="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>
+                                            <span className="w-1.5 h-1.5 bg-on-surface/40 rounded-full"></span>
                                             <span>Tumble dry low</span>
                                         </div>
                                         <div className="flex items-center gap-2">
-                                            <span className="w-1.5 h-1.5 bg-gray-400 rounded-full"></span>
+                                            <span className="w-1.5 h-1.5 bg-on-surface/40 rounded-full"></span>
                                             <span>Iron on low heat</span>
                                         </div>
                                     </div>
                                 </div>
                             </AccordionContent>
                         </AccordionItem>
-                        <AccordionItem value="shipping">
-                            <AccordionTrigger className="text-gray-800 hover:text-rose-600 hover:no-underline">
+                        <AccordionItem value="shipping" className="border-b hairline-ghost-border">
+                            <AccordionTrigger className="text-on-surface hover:text-primary hover:no-underline font-serif">
                                 Delivery & Returns
                             </AccordionTrigger>
                             <AccordionContent>
-                                <div className="text-gray-600 space-y-3 leading-relaxed">
-                                    <p><strong className="text-gray-900">Delivery:</strong> We ship within 24-48 hours. Expected delivery is 3-7 business days depending on your location.</p>
-                                    <p><strong className="text-gray-900">Returns:</strong> Easy 7-day return policy. If you are not satisfied with your purchase, you can return it for a full refund or exchange. Items must be unworn and in original condition.</p>
+                                <div className="text-on-surface/80 space-y-3 leading-relaxed font-sans text-sm">
+                                    <p><strong className="text-on-surface font-semibold">Delivery:</strong> We ship within 24-48 hours. Expected delivery is 3-7 business days depending on your location.</p>
+                                    <p><strong className="text-on-surface font-semibold">Returns:</strong> Easy 7-day return policy. If you are not satisfied with your purchase, you can return it for a full refund or exchange. Items must be unworn and in original condition.</p>
                                 </div>
                             </AccordionContent>
                         </AccordionItem>
@@ -293,18 +294,18 @@ export function ProductDetails({ product }: ProductDetailsProps) {
 
                 {/* Features / Benefits (Re-styled below accordions) */}
                 <div className="grid grid-cols-2 gap-4 pt-8 mt-4">
-                    <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
-                        <Truck className="w-5 h-5 text-gray-700" />
+                    <div className="flex items-center gap-3 p-3 bg-surface-container-lowest border hairline-ghost-border rounded-lg ambient-shadow-sm">
+                        <Truck className="w-5 h-5 text-on-surface" />
                         <div>
-                            <p className="text-xs font-semibold text-gray-900 uppercase tracking-wide">Free Shipping</p>
-                            <p className="text-[10px] text-gray-500">On orders over ₹999</p>
+                            <p className="text-xs font-bold font-sans text-on-surface uppercase tracking-[0.1em]">Free Shipping</p>
+                            <p className="text-[10px] text-on-surface/60 font-medium">On orders over ₹999</p>
                         </div>
                     </div>
-                    <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg">
-                        <ShieldCheck className="w-5 h-5 text-gray-700" />
+                    <div className="flex items-center gap-3 p-3 bg-surface-container-lowest border hairline-ghost-border rounded-lg ambient-shadow-sm">
+                        <ShieldCheck className="w-5 h-5 text-on-surface" />
                         <div>
-                            <p className="text-xs font-semibold text-gray-900 uppercase tracking-wide">Secure Payment</p>
-                            <p className="text-[10px] text-gray-500">100% encrypted</p>
+                            <p className="text-xs font-bold font-sans text-on-surface uppercase tracking-[0.1em]">Secure Checkout</p>
+                            <p className="text-[10px] text-on-surface/60 font-medium">100% encrypted</p>
                         </div>
                     </div>
                 </div>
